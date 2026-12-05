@@ -230,3 +230,22 @@ These limitations are documented to distinguish the current prototype from a pro
 TrustChain AI aims to make automated decision systems more transparent, explainable, accountable, and auditable by connecting evidence, decisions, confidence, human review, and post-decision outcomes.
 
 **Built as a prototype for the SpectoV AI Engineer Intern Hackathon.**
+
+## AI Assistance and Third-Party Technology Disclosure
+
+### Development Assistance
+ChatGPT (OpenAI) was used as an AI-assisted development and learning tool during project planning, implementation guidance, debugging, and documentation preparation. The participant is responsible for reviewing, understanding, testing, and presenting the submitted implementation.
+
+### Technologies Used
+- Python
+- Streamlit
+- Git and GitHub
+
+### AI Models and APIs
+The current prototype does not integrate an external LLM or commercial AI inference API. Its decision-making functionality is implemented using transparent rule-based logic.
+
+### Dataset and Evidence Disclosure
+The project uses synthetic vendor information and demonstration evidence. It does not currently retrieve or verify live records from government registries or external certification databases.
+
+### Data Storage
+Audit records and human review feedback are stored locally in JSON files.
