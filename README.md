@@ -26,54 +26,36 @@ TrustChain AI addresses this challenge by maintaining a structured record of:
 - Human review feedback
 - Post-decision outcome comparison
 
+---
+
 ## Key Features
 
-### 1. Evidence Analysis
-- Evaluates vendor information.
-- Identifies missing required information.
-- Checks supporting evidence.
-- Detects conflicting information.
+1. **Vendor Evidence Analysis** – Analyzes vendor information and identifies missing information and evidence.
+2. **Conflict Detection** – Detects inconsistencies in submitted vendor information.
+3. **Automated Decision Engine** – Generates Approve, Reject, or Manual Review decisions using transparent rule-based logic.
+4. **Confidence Scoring** – Calculates a heuristic confidence score and provides scoring explanations.
+5. **Evidence Provenance** – Displays the evidence associated with each evaluation.
+6. **Decision Trace** – Maintains a six-step trace explaining the decision process.
+7. **Unique Audit IDs** – Assigns unique identifiers to audit records.
+8. **Audit History** – Stores and displays previous vendor evaluations, including decision details and provenance.
+9. **Sidebar Navigation** – Provides separate dashboard sections for Vendor Evaluation, Audit History, Human Review & Feedback, and Predicted vs Actual Outcome.
+10. **Audit Search and Filtering** – Allows users to search audit records by vendor name and filter by decision.
+11. **Human Review Feedback** – Collects reviewer outcomes and comments linked to an Audit ID.
+12. **Outcome Comparison** – Compares AI decisions with human-reported outcomes.
+13. **Error Attribution** – Identifies matching decisions, human-review escalations, false approvals, and false rejections.
 
-### 2. Explainable Decision Engine
-- Generates three possible decisions:
-  - Approve
-  - Reject
-  - Manual Review
-- Displays reasons supporting the decision.
+---
 
-### 3. Confidence Scoring
-- Calculates a transparent rule-based confidence score.
-- Explains the factors affecting confidence.
-- Reflects missing information, missing evidence, and conflicts.
+## Dashboard Navigation
 
-### 4. Evidence Provenance
-- Maintains source information associated with evaluated evidence.
-- Displays evidence provenance in the audit history.
+The Streamlit dashboard is organized into four sections:
 
-### 5. Decision Trace
-Records a six-step decision trace:
-1. Vendor information received
-2. Required information check
-3. Supporting evidence check
-4. Conflict detection
-5. Decision rules evaluated
-6. Confidence score calculated
+- **Vendor Evaluation:** Enter vendor information and view analysis results.
+- **Audit History:** Search, filter, and inspect previous evaluations.
+- **Human Review & Feedback:** Submit human review outcomes and inspect feedback history.
+- **Predicted vs Actual Outcome:** Compare AI decisions with human-reported outcomes and view error attribution.
 
-### 6. Audit Trail
-- Generates a unique Audit ID for new records.
-- Stores vendor information, decisions, confidence scores, provenance, and decision traces.
-- Maintains audit history in JSON format.
-
-### 7. Human Review and Feedback
-- Allows reviewers to submit actual outcomes.
-- Stores reviewer comments and review dates.
-- Links feedback to the original audit record using its Audit ID.
-
-### 8. Outcome Comparison and Error Attribution
-- Compares predicted decisions with human-reviewed outcomes.
-- Identifies matching decisions.
-- Distinguishes human-review escalations from decision discrepancies.
-- Provides basic rule-based error attribution, including false approvals and false rejections.
+The dashboard uses JSON files for local audit and feedback storage.
 
 ---
 
@@ -231,6 +213,8 @@ TrustChain AI aims to make automated decision systems more transparent, explaina
 
 **Built as a prototype for the SpectoV AI Engineer Intern Hackathon.**
 
+---
+
 ## AI Assistance and Third-Party Technology Disclosure
 
 ### Development Assistance
@@ -249,3 +233,5 @@ The project uses synthetic vendor information and demonstration evidence. It doe
 
 ### Data Storage
 Audit records and human review feedback are stored locally in JSON files.
+
+---
